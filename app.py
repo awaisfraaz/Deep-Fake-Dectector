@@ -1208,6 +1208,10 @@ def predict():
 # ----------------------------------------------------
 # Application Initializer
 # ----------------------------------------------------
+# ----------------------------------------------------
+# Application Initializer
+# ----------------------------------------------------
 if __name__ == '__main__':
     load_app_models()
     # Bind to 0.0.0.0 for Docker container accessibility
+    app.run(host='0.0.0.0', port=7860, debug=False)
